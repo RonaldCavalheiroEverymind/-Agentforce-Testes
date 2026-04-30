@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Categoria --></label>
+    <name>Categoria__c</name>
+    <picklistValues>
+        <masterLabel>Animacao</masterLabel>
+        <translation><!-- Animacao --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Imagem</masterLabel>
+        <translation><!-- Imagem --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Video</masterLabel>
+        <translation><!-- Video --></translation>
+    </picklistValues>
+</CustomFieldTranslation>
