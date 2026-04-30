@@ -9,19 +9,19 @@
         <valueSetDefinition>
             <sorted>false</sorted>
             <value>
-                <fullName>GC1000 series</fullName>
-                <default>false</default>
-                <label>GC1000 series</label>
+                <fullName>ImageLab</fullName>
+                <default>true</default>
+                <label>ImageLab</label>
             </value>
             <value>
-                <fullName>GC5000 series</fullName>
+                <fullName>VideoLab</fullName>
                 <default>false</default>
-                <label>GC5000 series</label>
+                <label>VideoLab</label>
             </value>
             <value>
-                <fullName>GC3000 series</fullName>
+                <fullName>AniLab</fullName>
                 <default>false</default>
-                <label>GC3000 series</label>
+                <label>AniLab</label>
             </value>
         </valueSetDefinition>
     </valueSet>

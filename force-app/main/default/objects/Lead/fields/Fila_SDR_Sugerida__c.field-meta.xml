@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fila_SDR_Sugerida__c</fullName>
+    <formula>CASE(Faixa_Funcionarios__c, '1-10', 'SDR_SMB_1_10', '11-50', 'SDR_GROWTH_11_50', '51-250', 'SDR_MIDMARKET_51_250', '250+', 'SDR_ENTERPRISE_250_PLUS', 'SDR_TRIAGEM') </formula>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+    <label>Fila SDR Sugerida</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Text</type>
+</CustomField>

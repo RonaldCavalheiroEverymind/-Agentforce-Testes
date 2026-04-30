@@ -4,6 +4,62 @@
         <fullName>Standard</fullName>
         <active>true</active>
         <ruleEntry>
+            <assignedTo>SDR_SMB_1_10</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems>
+                <field>Lead.Canal_Origem_Comercial__c</field>
+                <operation>equals</operation>
+                <value>WhatsApp,Chat Web</value>
+            </criteriaItems>
+            <criteriaItems>
+                <field>Lead.Fila_SDR_Sugerida__c</field>
+                <operation>equals</operation>
+                <value>SDR_SMB_1_10</value>
+            </criteriaItems>
+        </ruleEntry>
+        <ruleEntry>
+            <assignedTo>SDR_GROWTH_11_50</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems>
+                <field>Lead.Canal_Origem_Comercial__c</field>
+                <operation>equals</operation>
+                <value>WhatsApp,Chat Web</value>
+            </criteriaItems>
+            <criteriaItems>
+                <field>Lead.Fila_SDR_Sugerida__c</field>
+                <operation>equals</operation>
+                <value>SDR_GROWTH_11_50</value>
+            </criteriaItems>
+        </ruleEntry>
+        <ruleEntry>
+            <assignedTo>SDR_MIDMARKET_51_250</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems>
+                <field>Lead.Canal_Origem_Comercial__c</field>
+                <operation>equals</operation>
+                <value>WhatsApp,Chat Web</value>
+            </criteriaItems>
+            <criteriaItems>
+                <field>Lead.Fila_SDR_Sugerida__c</field>
+                <operation>equals</operation>
+                <value>SDR_MIDMARKET_51_250</value>
+            </criteriaItems>
+        </ruleEntry>
+        <ruleEntry>
+            <assignedTo>SDR_ENTERPRISE_250_PLUS</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems>
+                <field>Lead.Canal_Origem_Comercial__c</field>
+                <operation>equals</operation>
+                <value>WhatsApp,Chat Web</value>
+            </criteriaItems>
+            <criteriaItems>
+                <field>Lead.Fila_SDR_Sugerida__c</field>
+                <operation>equals</operation>
+                <value>SDR_ENTERPRISE_250_PLUS</value>
+            </criteriaItems>
+        </ruleEntry>
+        <ruleEntry>
             <assignedTo>epic.930557b11d77@orgfarm.salesforce.com</assignedTo>
             <assignedToType>User</assignedToType>
             <criteriaItems>

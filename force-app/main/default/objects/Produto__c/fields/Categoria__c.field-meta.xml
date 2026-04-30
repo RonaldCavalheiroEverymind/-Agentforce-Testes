@@ -24,6 +24,16 @@
                 <default>false</default>
                 <label>Animacao</label>
             </value>
+            <value>
+                <fullName>Animacao 2D</fullName>
+                <default>false</default>
+                <label>Animacao 2D</label>
+            </value>
+            <value>
+                <fullName>Animacao 3D</fullName>
+                <default>false</default>
+                <label>Animacao 3D</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>
